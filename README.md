@@ -21,7 +21,7 @@ The folder contains the following files:
 
 ## Data Availability
 
-The `data` folder contains publicly redistributable replication materials and machine-readable coefficient tables.
+The `data` folder contains machine-readable coefficient tables.
 
 Daily financial data from LSEG Datastream, S&P Global iBoxx, and Moody's Analytics are proprietary and cannot be redistributed.
 
