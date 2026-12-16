@@ -1,6 +1,6 @@
 **** LP spillover, descriptive charts 	*****
 **** Alexander Jung *****
-**** November 23, 2026 *****
+**** December 16, 2026 *****
 
 
 *** note for bank bond yields heterogeneity choose sample 2
