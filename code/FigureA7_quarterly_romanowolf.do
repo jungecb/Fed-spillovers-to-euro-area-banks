@@ -1,8 +1,7 @@
 **** LP spillover 	*****
 **** Alexander Jung *****
-**** October 27, 2026 *****
+**** December 16, 2026 *****
 
-*ssc install boottest
 *ssc install newey2
 
 clear
