@@ -1,8 +1,11 @@
-Data
-This folder contains the data materials for the replication of the paper "Do Fed Monetary Policy Communications Spill Over to Euro Area Banks?"
+## Data Availability
 
-The folder includes publicly redistributable data, FOMC event lists, and machine-readable coefficient tables.
+The `data` folder contains publicly redistributable replication materials.
 
-Proprietary data from LSEG Datastream, S&P Global iBoxx, and Moody's Analytics are not included due to licensing restrictions.
+The machine-readable coefficients underlying the figures presented in the paper are provided in the Excel file **`Coefficients_Figures.xlsx`**.
 
-Series identifiers and instructions for accessing proprietary data will be provided.
+Daily financial data from LSEG Datastream, S&P Global iBoxx, and Moody's Analytics are proprietary and cannot be redistributed.
+
+Series identifiers and access instructions are documented in Table A.1 of the paper and the replication materials.
+
+Full replication requires licensed access to these proprietary data sources.
