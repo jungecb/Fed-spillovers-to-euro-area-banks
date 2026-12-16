@@ -2,7 +2,6 @@
 **** Alexander Jung *****
 **** December 15, 2026 *****
 
-*ssc install boottest
 *ssc install newey2
 
 clear
