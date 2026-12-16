@@ -1,6 +1,6 @@
 # Do Fed Monetary Policy Communications Spill Over to Euro Area Banks?
 
-Replication materials for the research paper entitled *"Do Fed Monetary Policy Communications Spill Over to Euro Area Banks?"* by Alexander Jung.
+Replication materials for the research paper entitled *"Do Fed Monetary Policy Communications Spill Over to Euro Area Banks?"* by Alexander Jung (forthcoming in Macroeconomic Dynamics).
 
 ## Replication Code
 
